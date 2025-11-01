@@ -1,0 +1,77 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Flutter: Run Debug",
+			"type": "shell",
+			"command": "flutter",
+			"args": [
+				"run",
+				"--debug"
+			],
+			"isBackground": true,
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			}
+		},
+		{
+			"label": "Flutter: Run Release",
+			"type": "shell",
+			"command": "flutter",
+			"args": [
+				"run",
+				"--release"
+			],
+			"isBackground": true,
+			"group": "build"
+		},
+		{
+			"label": "Flutter: Build APK",
+			"type": "shell",
+			"command": "flutter",
+			"args": [
+				"build",
+				"apk"
+			],
+			"group": "build"
+		},
+		{
+			"label": "Flutter: Clean",
+			"type": "shell",
+			"command": "flutter",
+			"args": [
+				"clean"
+			],
+			"group": "build"
+		},
+		{
+			"label": "Flutter: Get Dependencies",
+			"type": "shell",
+			"command": "flutter",
+			"args": [
+				"pub",
+				"get"
+			],
+			"group": "build"
+		},
+		{
+			"label": "Flutter: Run Tests",
+			"type": "shell",
+			"command": "flutter",
+			"args": [
+				"test"
+			],
+			"group": "test"
+		},
+		{
+			"label": "Dart: Analyze",
+			"type": "shell",
+			"command": "dart",
+			"args": [
+				"analyze"
+			],
+			"group": "build"
+		}
+	]
+}
